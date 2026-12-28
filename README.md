@@ -158,6 +158,3 @@ Run `npm run voice:setup`, then install a language model from the **Capabilities
 
 Run `npm run build` first, then run `npm start`. The production app expects the generated `dist/` directory.
 
-## License
-
-No license has been added to this project yet. Add a license file before distributing or reusing the project externally.
